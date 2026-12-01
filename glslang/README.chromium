@@ -3,7 +3,7 @@ Short Name: glslang
 URL: https://github.com/KhronosGroup/glslang
 Update Mechanism: Autoroll
 Version: N/A
-Revision: c5cc7f5e8e10fb67e9ef973d08c22cdd70b3f005
+Revision: 7b706f9a6b16e4233003ef72989b988f0d4cef39
 Security Critical: yes
 Shipped: no
 License: MIT
