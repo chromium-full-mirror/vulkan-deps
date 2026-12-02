@@ -4,7 +4,7 @@ Version: N/A
 URL: https://github.com/KhronosGroup/Vulkan-Tools
 Update Mechanism: Autoroll
 SOURCE CODE: git clone https://github.com/KhronosGroup/Vulkan-Tools.git
-Revision: a3993147f06ab989455b8ac1995fd5b5ca134c15
+Revision: be01713d603c9883bfd2a256c80b6888433803dd
 Security Critical: no
 Shipped: no
 License: Apache-2.0
