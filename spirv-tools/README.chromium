@@ -3,7 +3,7 @@ Short Name: SPIRV-Tools
 URL: https://github.com/KhronosGroup/SPIRV-Tools.git
 Update Mechanism: Autoroll
 Version: N/A
-Revision: 0ce52cfaf9a288e67bc830b1d72d52087fc3f143
+Revision: 03f203a5752d76946f3faab64be43b650ab7bc72
 Security Critical: yes
 Shipped: yes
 License: Apache-2.0
