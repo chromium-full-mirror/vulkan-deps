@@ -37,7 +37,7 @@ vars = {
   'vulkan_utility_libraries_revision': '9eb2fc21e898f5a5f1b5da7c68aef0fd2c985672',
 
   # Current revision of Khronos Vulkan-ValidationLayers.
-  'vulkan_validation_revision': 'b51f9a4873d4e29e0bd0d51595bf469e238f1592',
+  'vulkan_validation_revision': '49c6486f79184ffa566b79ecfe47c491878f8c90',
 }
 
 deps = {

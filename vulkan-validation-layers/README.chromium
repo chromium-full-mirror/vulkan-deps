@@ -4,7 +4,7 @@ Version: N/A
 URL: https://github.com/KhronosGroup/Vulkan-ValidationLayers
 Update Mechanism: Autoroll
 SOURCE CODE: git clone https://github.com/KhronosGroup/Vulkan-ValidationLayers.git
-Revision: b51f9a4873d4e29e0bd0d51595bf469e238f1592
+Revision: 49c6486f79184ffa566b79ecfe47c491878f8c90
 Security Critical: no
 Shipped: no
 License: Apache-2.0
