@@ -31,7 +31,7 @@ vars = {
   'vulkan_loader_revision': '47fb7ffc516c6b3338bb498729fc712cc8d17222',
 
   # Current revision of Khronos Vulkan-Tools.
-  'vulkan_tools_revision': 'efbd1b37dd088590e667ff133429ff32c8095c5c',
+  'vulkan_tools_revision': '3306a4e1f9da7a6af81117e08315e03199d411c0',
 
   # Current revision of Khronos Vulkan-Utility-Libraries.
   'vulkan_utility_libraries_revision': '92ff93e94cbf0244336720ed98cbfdc2c84d5350',
