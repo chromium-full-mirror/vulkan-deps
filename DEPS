@@ -19,7 +19,7 @@ vars = {
   'spirv_cross_revision': 'b8fcf307f1f347089e3c46eb4451d27f32ebc8d3',
 
   # Current revision fo the SPIRV-Headers Vulkan support library.
-  'spirv_headers_revision': '127dc5fe0939f6669466a0ccef816f8b1f6c70fd',
+  'spirv_headers_revision': 'fb7d5ab23313c09950e95d55d88366a2ce6f40c6',
 
   # Current revision of SPIRV-Tools for Vulkan.
   'spirv_tools_revision': '4032a7e10e840871c64604f0cf81f499ea248ce1',
