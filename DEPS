@@ -22,7 +22,7 @@ vars = {
   'spirv_headers_revision': 'fb7d5ab23313c09950e95d55d88366a2ce6f40c6',
 
   # Current revision of SPIRV-Tools for Vulkan.
-  'spirv_tools_revision': '4032a7e10e840871c64604f0cf81f499ea248ce1',
+  'spirv_tools_revision': 'edb87420dfcd87d449c9c7c30e507d025cb91c65',
 
   # Current revision of Khronos Vulkan-Headers.
   'vulkan_headers_revision': 'ca4ece43971296ea761ab4d80425b2bdc142db71',
