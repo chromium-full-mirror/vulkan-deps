@@ -3,7 +3,7 @@ Short Name: Vulkan
 URL: https://github.com/KhronosGroup/Vulkan-Headers
 Update Mechanism: Autoroll
 Version: N/A
-Revision: 73622037ccd882a139502ab40c5e01e73bf14808
+Revision: 69adb3b9f65bd88e3b1794dc04dd3a9de660f13b
 Security Critical: yes
 Shipped: yes
 License: Apache-2.0
