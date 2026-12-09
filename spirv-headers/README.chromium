@@ -3,7 +3,7 @@ Short Name: spirv-headers
 URL: https://github.com/KhronosGroup/SPIRV-Headers.git
 Update Mechanism: Autoroll
 Version: N/A
-Revision: fb7d5ab23313c09950e95d55d88366a2ce6f40c6
+Revision: 7944ae8122329d77f6618b5984bd95335828eb1a
 Security Critical: yes
 Shipped: yes
 License: MIT
