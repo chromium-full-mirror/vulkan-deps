@@ -13,7 +13,7 @@ vars = {
   'glslang_revision': 'b55394ed24dd3777debe889e6d891b170d188697',
 
   # Current revision of Lunarg VulkanTools
-  'lunarg_vulkantools_revision': '52b19591d0043ed3ae37ad7c900643add38d3fe3',
+  'lunarg_vulkantools_revision': '02efd19688966c7ca369a9e520fea769b9b252b2',
 
   # Current revision of spirv-cross, the Khronos SPIRV cross compiler.
   'spirv_cross_revision': 'b8fcf307f1f347089e3c46eb4451d27f32ebc8d3',
