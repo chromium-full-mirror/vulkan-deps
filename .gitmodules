@@ -4,9 +4,6 @@
 [submodule "lunarg-vulkantools/src"]
 	path = lunarg-vulkantools/src
 	url = https://chromium.googlesource.com/external/github.com/LunarG/VulkanTools
-[submodule "spirv-cross/src"]
-	path = spirv-cross/src
-	url = https://chromium.googlesource.com/external/github.com/KhronosGroup/SPIRV-Cross
 [submodule "spirv-headers/src"]
 	path = spirv-headers/src
 	url = https://chromium.googlesource.com/external/github.com/KhronosGroup/SPIRV-Headers

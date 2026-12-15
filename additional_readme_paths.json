@@ -1,7 +1,6 @@
 [
     "glslang",
     "lunarg-vulkantools",
-    "spirv-cross",
     "spirv-headers",
     "spirv-tools",
     "vulkan-headers",

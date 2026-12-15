@@ -4,7 +4,6 @@ This meta-repo houses several interdependent Khronos Vulkan repositories:
 
  * [glslang](https://github.com/KhronosGroup/glslang)
  * [LunarG/VulkanTools](https://github.com/LunarG/VulkanTools)
- * [SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross)
  * [SPIRV-Headers](https://github.com/KhronosGroup/SPIRV-Headers)
  * [SPIRV-Tools](https://github.com/KhronosGroup/SPIRV-Tools)
  * [Vulkan-Headers](https://github.com/KhronosGroup/Vulkan-Headers)
