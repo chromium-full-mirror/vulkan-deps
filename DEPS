@@ -16,7 +16,7 @@ vars = {
   'lunarg_vulkantools_revision': 'd81e6b97b8b347108716233d8945531f561c1c1a',
 
   # Current revision fo the SPIRV-Headers Vulkan support library.
-  'spirv_headers_revision': '7944ae8122329d77f6618b5984bd95335828eb1a',
+  'spirv_headers_revision': 'ce4f29cd5a7b810166292fcf2bb0f7fb9918c60e',
 
   # Current revision of SPIRV-Tools for Vulkan.
   'spirv_tools_revision': '3c0b4c87968853d17ed98f4d84ae1980177f769d',
