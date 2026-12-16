@@ -13,7 +13,7 @@ vars = {
   'glslang_revision': '77380f9ed994c8b8da96e36f503841440a8daf29',
 
   # Current revision of Lunarg VulkanTools
-  'lunarg_vulkantools_revision': 'd81e6b97b8b347108716233d8945531f561c1c1a',
+  'lunarg_vulkantools_revision': 'b5e9669190623a3e635f38e1f7eaefdc0a6f3581',
 
   # Current revision fo the SPIRV-Headers Vulkan support library.
   'spirv_headers_revision': 'ce4f29cd5a7b810166292fcf2bb0f7fb9918c60e',
