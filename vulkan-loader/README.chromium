@@ -4,7 +4,7 @@ Version: N/A
 URL: https://github.com/KhronosGroup/Vulkan-Loader
 Update Mechanism: Autoroll
 SOURCE CODE: git clone https://github.com/KhronosGroup/Vulkan-Loader.git
-Revision: 85adf3bc5b88235396bdd3f9c057d8aa83c9c7b6
+Revision: d5a0ccaa5f46c29c5d3260a85966e7895174bf26
 Security Critical: no
 Shipped: yes
 License: Apache-2.0
