@@ -4,7 +4,7 @@ Version: N/A
 URL: https://github.com/LunarG/VulkanTools
 Update Mechanism: Autoroll
 SOURCE CODE: git clone https://github.com/LunarG/VulkanTools.git
-Revision: a0159d22f8dac172a1793728628cff71427b1163
+Revision: bdb6159d613374bebd6c7f62ace42697bebb7ef6
 Security Critical: no
 Shipped: no
 License: Apache-2.0
