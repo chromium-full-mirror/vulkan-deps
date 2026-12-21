@@ -10,7 +10,7 @@ vars = {
   'chromium_git': 'https://chromium.googlesource.com',
 
   # Current revision of glslang, the Khronos SPIRV compiler.
-  'glslang_revision': 'df7a237de4661567ba8201427e80ae219dea9f5f',
+  'glslang_revision': '07b061dc9fea7b21fda2afb6d3fa67d556487eec',
 
   # Current revision of Lunarg VulkanTools
   'lunarg_vulkantools_revision': 'bdb6159d613374bebd6c7f62ace42697bebb7ef6',
